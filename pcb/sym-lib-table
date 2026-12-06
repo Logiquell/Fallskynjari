@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Fallskynjari") (type "KiCad") (uri "${KIPRJMOD}/Fallskynjari.kicad_sym") (options "") (descr ""))
+)
